@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Professional portfolio of Babu Husain S, a skilled Front End Developer specializing in React.js, Node.js, Express, and MongoDB. Explore my 3D glassmorphic web projects and work experience.">
+  <meta name="keywords"
+    content="Babu Husain S, Front End Developer, React Developer, Full Stack Developer, portfolio, web developer, Thoothukudi, Tamil Nadu, 3D UI, Web Development">
+  <meta name="author" content="Babu Husain S">
+  <title>Babu Husain S | Front End Developer | 3D Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Lucide Icons Local -->
+  <script src="lucide.min.js"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css?v=1.3">
+</head>
+
+<body>
+  <!-- Theme Initialization Script -->
+  <script>
+    (function () {
+      const theme = localStorage.getItem('theme') || 'dark';
+      if (theme === 'light') {
+        document.body.classList.add('light-theme');
+      }
+    })();
+  </script>
+  <!-- Background Canvas/Grid -->
+  <div class="bg-grid"></div>
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <div class="bg-glow bg-glow-3"></div>
+
+  <!-- Floating Navigation -->
+  <header class="header">
+    <nav class="nav-container">
+      <a href="#hero" class="nav-logo">
+
+      </a>
+
+      <div class="nav-menu-wrapper">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#about" class="nav-link active" id="link-about">About</a></li>
+          <li><a href="#skills" class="nav-link" id="link-skills">Skills</a></li>
+          <li><a href="#experience" class="nav-link" id="link-experience">Experience</a></li>
+          <li><a href="#projects" class="nav-link" id="link-projects">Projects</a></li>
+          <li><a href="#education" class="nav-link" id="link-education">Education</a></li>
+          <li><a href="#contact" class="nav-link contact-btn" id="link-contact">Get In Touch</a></li>
+        </ul>
+
+        <!-- Theme Toggle Button -->
+        <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" />
+            <path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" />
+            <path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        </button>
+
+        <!-- Hamburger Menu for Mobile -->
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="section-container hero-container">
+        <div class="hero-content">
+          <div class="badge-3d scroll-anim-left">
+            <span class="badge-dot"></span> Available for Opportunities
+          </div>
+          <h1 class="hero-title scroll-anim-left">
+            Hi, I'm <span class="text-glow">Babu Husain S</span>
+          </h1>
+          <h2 class="hero-subtitle scroll-anim-left">Front End Developer</h2>
+          <p class="hero-description scroll-anim-left">
+            I build responsive, clean, and interactive user interfaces. Specializing in modern React ecosystems,
+            responsive UI layouts, and full-stack integration to deliver outstanding user experiences.
+          </p>
+          <div class="hero-meta scroll-anim-left">
+            <div class="meta-item">
+              <i data-lucide="map-pin" class="meta-icon"></i>
+              <span>Thoothukudi, Tamil Nadu</span>
+            </div>
+            <div class="meta-item">
+              <i data-lucide="mail" class="meta-icon"></i>
+              <a href="mailto:babuhusain2126@gmail.com">babuhusain2126@gmail.com</a>
+            </div>
+            <div class="meta-item">
+              <i data-lucide="phone" class="meta-icon"></i>
+              <a href="tel:+917538850829">+91 75388 50829</a>
+            </div>
+          </div>
+          <div class="hero-buttons scroll-anim-left">
+            <a href="#projects" class="btn btn-primary btn-3d">
+              <span>View Projects</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary btn-3d">
+              <span>Contact Me</span>
+              <i data-lucide="message-square"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive 3D Profile Frame -->
+        <div class="hero-visual scroll-anim-right">
+          <div class="profile-card-3d" id="profileCard">
+            <div class="profile-card-inner">
+              <div class="profile-image-container">
+                <img src="./WhatsApp Image 2026-06-01 at 10.44.19 AM.jpeg" alt="Babu Husain S - Developer Profile Image"
+                  class="profile-img">
+                <div class="profile-glow"></div>
+              </div>
+              <div class="profile-details-3d">
+                <div class="profile-name">Babu Husain S</div>
+                <div class="profile-role">Full Stack Enthusiast</div>
+                <div class="profile-status">
+                  <span class="status-indicator online"></span>
+                  <span>Coding Daily</span>
+                </div>
+              </div>
+            </div>
+            <!-- Floating element inside container for depth -->
+            <div class="floating-badge fb-1">
+              <i data-lucide="react"></i>
+            </div>
+            <div class="floating-badge fb-2">
+              <i data-lucide="code-2"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span class="mouse-icon">
+          <span class="mouse-wheel"></span>
+        </span>
+        <span class="scroll-text">Scroll Down</span>
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL SUMMARY SECTION -->
+    <section id="about" class="about-section section-padding">
+      <div class="section-container">
+        <h2 class="section-header scroll-anim">
+          <span class="section-header-num">01.</span> Professional Summary
+        </h2>
+        <div class="about-card-3d scroll-anim" id="aboutCard">
+          <div class="card-glow-effect"></div>
+          <div class="about-card-content">
+            <div class="about-icon-box">
+              <i data-lucide="user" class="about-icon"></i>
+            </div>
+            <div class="about-text">
+              <p>
+                Aspiring <strong>Full Stack Web Developer</strong> with hands-on experience in <strong>HTML5, CSS3,
+                  JavaScript, Bootstrap, React.js, Node.js, and MongoDB</strong>. Experienced in building clean,
+                responsive, and user-friendly web applications through academic projects and internship experience.
+              </p>
+              <p>
+                Proven ability to build robust <strong>RESTful APIs</strong> and seamlessly integrate them with frontend
+                components. Eager to contribute to a dynamic development team with a strong foundation in both frontend
+                and backend technologies, bringing a collaborative approach and structured thinking.
+              </p>
+              <div class="summary-stats">
+                <div class="stat-item">
+                  <div class="stat-num">2026</div>
+                  <div class="stat-label">Internship Year</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-num">4+</div>
+                  <div class="stat-label">Key Projects</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-num">60+</div>
+                  <div class="stat-label">People Managed</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="skills-section section-padding">
+      <div class="section-container">
+        <h2 class="section-header scroll-anim">
+          <span class="section-header-num">02.</span> Technical Skills
+        </h2>
+        <p class="section-desc scroll-anim">Here are the technologies and tools I specialize in to bring modern,
+          scalable web applications to life.</p>
+
+        <div class="skills-grid">
+          <!-- Skill Category: Frontend -->
+          <div class="skill-card-3d scroll-anim" id="skillCard1">
+            <div class="skill-header">
+              <i data-lucide="layout" class="skill-cat-icon icon-cyan"></i>
+              <h3>Frontend Core</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>HTML5 / CSS3</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar bar-cyan" style="width: 90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>JavaScript (ES6+)</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar bar-cyan" style="width: 85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Bootstrap</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar bar-cyan" style="width: 80%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Category: Frameworks -->
+          <div class="skill-card-3d scroll-anim" id="skillCard2">
+            <div class="skill-header">
+              <i data-lucide="atom" class="skill-cat-icon icon-blue"></i>
+              <h3>Frameworks</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>React.js</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar bar-blue" style="width: 85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Virtual DOM & Hooks</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar bar-blue" style="width: 80%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>State Management</span>
+                  <span>75%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar bar-blue" style="width: 75%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Category: Backend -->
+          <div class="skill-card-3d scroll-anim" id="skillCard3">
+            <div class="skill-header">
+              <i data-lucide="server" class="skill-cat-icon icon-green"></i>
+              <h3>Backend</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Node.js</span>
+                  <span>75%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar bar-green" style="width: 75%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Express.js</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar bar-green" style="width: 80%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>RESTful API Design</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar bar-green" style="width: 85%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Category: Database & Tools -->
+          <div class="skill-card-3d scroll-anim" id="skillCard4">
+            <div class="skill-header">
+              <i data-lucide="database" class="skill-cat-icon icon-purple"></i>
+              <h3>Database & Tools</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>MongoDB</span>
+                  <span>75%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar bar-purple" style="width: 75%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Git & GitHub</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar bar-purple" style="width: 85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>VS Code</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-bar-container">
+                  <div class="skill-bar bar-purple" style="width: 90%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK EXPERIENCE SECTION -->
+    <section id="experience" class="experience-section section-padding">
+      <div class="section-container">
+        <h2 class="section-header scroll-anim">
+          <span class="section-header-num">03.</span> Work Experience
+        </h2>
+        <p class="section-desc scroll-anim">My professional journey covers full-stack web development internships,
+          auditing, and leadership roles.</p>
+
+        <div class="timeline-container">
+          <div class="timeline-line"></div>
+
+          <!-- Experience item: Hysas Technology -->
+          <div class="timeline-item scroll-anim">
+            <div class="timeline-dot-container">
+              <div class="timeline-dot dot-active"></div>
+            </div>
+            <div class="timeline-card-3d" id="expCard1">
+              <div class="exp-card-header">
+                <div class="exp-title-row">
+                  <h3>Full Stack Developer Intern</h3>
+                  <span class="exp-date">2026</span>
+                </div>
+                <div class="exp-company">Hysas Technology</div>
+              </div>
+              <div class="exp-card-body">
+                <ul>
+                  <li>Developed and maintained full stack web applications using React.js, Node.js, Express.js, and
+                    MongoDB.</li>
+                  <li>Built RESTful APIs and integrated them with frontend components to deliver dynamic, data-driven
+                    user interfaces.</li>
+                  <li>Collaborated with the development team to implement responsive UI designs using HTML5, CSS3, and
+                    Bootstrap.</li>
+                  <li>Participated in code reviews, debugging sessions, and Agile sprint planning to ensure timely
+                    project delivery.</li>
+                  <li>Gained hands-on experience deploying and testing web applications in a professional development
+                    environment.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience item: Muthoot Micro Finance -->
+          <div class="timeline-item scroll-anim">
+            <div class="timeline-dot-container">
+              <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-card-3d" id="expCard2">
+              <div class="exp-card-header">
+                <div class="exp-title-row">
+                  <h3>Internal Auditor</h3>
+                  <span class="exp-date">Apr 2025 – Dec 2025</span>
+                </div>
+                <div class="exp-company">Muthoot Micro Finance</div>
+              </div>
+              <div class="exp-card-body">
+                <ul>
+                  <li>Conducted internal audits to ensure compliance with company policies and financial regulations.
+                  </li>
+                  <li>Reviewed financial records and identified discrepancies to improve operational accuracy and
+                    reporting.</li>
+                  <li>Assisted in maintaining audit documentation and improving process efficiency.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience item: Arasan Vinayan -->
+          <div class="timeline-item scroll-anim">
+            <div class="timeline-dot-container">
+              <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-card-3d" id="expCard3">
+              <div class="exp-card-header">
+                <div class="exp-title-row">
+                  <h3>Production Supervisor</h3>
+                  <span class="exp-date">2023 – 2024</span>
+                </div>
+                <div class="exp-company">Arasan Vinayan Spinning Mill Private Limited</div>
+              </div>
+              <div class="exp-card-body">
+                <ul>
+                  <li>Managed daily production operations for a team of 60+ workers, ensuring smooth workflow and
+                    on-time output.</li>
+                  <li>Improved workflow efficiency by coordinating team tasks and monitoring daily performance metrics.
+                  </li>
+                  <li>Ensured compliance with safety standards and quality control procedures on the production floor.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience item: Woodland -->
+          <div class="timeline-item scroll-anim">
+            <div class="timeline-dot-container">
+              <div class="timeline-dot"></div>
+            </div>
+            <div class="timeline-card-3d" id="expCard4">
+              <div class="exp-card-header">
+                <div class="exp-title-row">
+                  <h3>Sales Executive</h3>
+                  <span class="exp-date">2020 – 2021</span>
+                </div>
+                <div class="exp-company">Woodland Showroom</div>
+              </div>
+              <div class="exp-card-body">
+                <ul>
+                  <li>Improved customer engagement and consistently achieved monthly sales targets.</li>
+                  <li>Assisted customers with product information and maintained positive client relationships.</li>
+                  <li>Supported sales growth through effective communication and excellent customer service skills.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects-section section-padding">
+      <div class="section-container">
+        <h2 class="section-header scroll-anim">
+          <span class="section-header-num">04.</span> Selected Projects
+        </h2>
+        <p class="section-desc scroll-anim">A showcase of some recent applications I've developed, focusing on robust
+          functionality and user-centered design.</p>
+
+        <div class="projects-grid">
+          <!-- Project 1: To-Do List Application -->
+          <div class="project-card-3d scroll-anim" id="projCard1">
+            <div class="project-card-image-stub bg-gradient-react">
+              <div class="project-card-icon-overlay">
+                <i data-lucide="check-square" class="proj-stub-icon"></i>
+              </div>
+            </div>
+            <div class="project-card-content">
+              <div class="project-tags">
+                <span class="tag">React.js</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">MongoDB</span>
+              </div>
+              <h3 class="project-title">To-Do List Application</h3>
+              <p class="project-description">
+                Built a full-stack task management application supporting 100+ task entries. Features persistent data
+                storage, secure API interactions, and a clean, responsive layout for all devices.
+              </p>
+              <ul class="project-points">
+                <li>MongoDB with Mongoose integration for persistent and efficient schema design.</li>
+                <li>Designed a responsive user interface using Bootstrap & CSS3 grid layouts.</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="project-link-btn" aria-label="View Source Code">
+                  <i data-lucide="github"></i> Code
+                </a>
+                <a href="#" class="project-link-btn primary-link" aria-label="Launch Live Project">
+                  <i data-lucide="external-link"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Product Listing Page -->
+          <div class="project-card-3d scroll-anim" id="projCard2">
+            <div class="project-card-image-stub bg-gradient-bootstrap">
+              <div class="project-card-icon-overlay">
+                <i data-lucide="shopping-bag" class="proj-stub-icon"></i>
+              </div>
+            </div>
+            <div class="project-card-content">
+              <div class="project-tags">
+                <span class="tag">React.js</span>
+                <span class="tag">Bootstrap</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <h3 class="project-title">Product Listing Page</h3>
+              <p class="project-description">
+                Developed a dynamic product listing system featuring real-time search, category filtering, and sorting
+                functionality to optimize user discovery rates.
+              </p>
+              <ul class="project-points">
+                <li>Created highly reusable React components to enforce design consistency.</li>
+                <li>Built a mobile-first responsive layout utilizing Bootstrap layouts.</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="project-link-btn" aria-label="View Source Code">
+                  <i data-lucide="github"></i> Code
+                </a>
+                <a href="#" class="project-link-btn primary-link" aria-label="Launch Live Project">
+                  <i data-lucide="external-link"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Basic Portfolio Website -->
+          <div class="project-card-3d scroll-anim" id="projCard3">
+            <div class="project-card-image-stub bg-gradient-html">
+              <div class="project-card-icon-overlay">
+                <i data-lucide="user-check" class="proj-stub-icon"></i>
+              </div>
+            </div>
+            <div class="project-card-content">
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <h3 class="project-title">Basic Portfolio Website</h3>
+              <p class="project-description">
+                Created a responsive personal website containing 5+ sections detailing projects, educational
+                backgrounds, contact forms, and custom-styled resume elements.
+              </p>
+              <ul class="project-points">
+                <li>Designed responsive UI grids using pure HTML5 semantic elements and CSS3 rules.</li>
+                <li>Ensured visual aesthetic consistency across desktop, tablet, and mobile displays.</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="project-link-btn" aria-label="View Source Code">
+                  <i data-lucide="github"></i> Code
+                </a>
+                <a href="#" class="project-link-btn primary-link" aria-label="Launch Live Project">
+                  <i data-lucide="external-link"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Landing Page Design -->
+          <div class="project-card-3d scroll-anim" id="projCard4">
+            <div class="project-card-image-stub bg-gradient-landing">
+              <div class="project-card-icon-overlay">
+                <i data-lucide="layout-template" class="proj-stub-icon"></i>
+              </div>
+            </div>
+            <div class="project-card-content">
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+              </div>
+              <h3 class="project-title">Landing Page Design</h3>
+              <p class="project-description">
+                Designed and built a clean, visually structured product landing page featuring pricing tables, dynamic
+                review blocks, and high conversion layouts.
+              </p>
+              <ul class="project-points">
+                <li>Employed modern layout styling techniques for typography and visual structure.</li>
+                <li>Implemented cross-browser compatible markup layout structure.</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="project-link-btn" aria-label="View Source Code">
+                  <i data-lucide="github"></i> Code
+                </a>
+                <a href="#" class="project-link-btn primary-link" aria-label="Launch Live Project">
+                  <i data-lucide="external-link"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & LANGUAGES SECTION -->
+    <section id="education" class="education-section section-padding">
+      <div class="section-container">
+        <div class="education-languages-grid">
+          <!-- Left Column: Education -->
+          <div class="education-block scroll-anim">
+            <h2 class="section-header">
+              <span class="section-header-num">05.</span> Education
+            </h2>
+            <div class="education-timeline-card-3d" id="eduCard1">
+              <div class="edu-card-decor"></div>
+              <div class="edu-card-content">
+                <span class="edu-year">2023</span>
+                <h3>Master of Arts — History</h3>
+                <p class="edu-college">V.O. Chidambaram College</p>
+                <div class="edu-desc">Deepened logical research skills, comprehensive source verification, and
+                  analytical writing styles.</div>
+              </div>
+            </div>
+            <div class="education-timeline-card-3d" id="eduCard2">
+              <div class="edu-card-decor"></div>
+              <div class="edu-card-content">
+                <span class="edu-year">2020</span>
+                <h3>Bachelor of Arts — History</h3>
+                <p class="edu-college">V.O. Chidambaram College</p>
+                <div class="edu-desc">Developed robust historical analytical methodologies and structured communication
+                  skills.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Languages -->
+          <div class="languages-block scroll-anim">
+            <h2 class="section-header">
+              <span class="section-header-num">06.</span> Languages
+            </h2>
+            <div class="languages-card-3d" id="langCard">
+              <div class="lang-item">
+                <div class="lang-info">
+                  <span class="lang-name">English</span>
+                  <span class="lang-level">Fluent</span>
+                </div>
+                <div class="lang-bubbles">
+                  <span class="bubble active"></span>
+                  <span class="bubble active"></span>
+                  <span class="bubble active"></span>
+                  <span class="bubble active"></span>
+                  <span class="bubble"></span>
+                </div>
+              </div>
+
+              <div class="lang-item">
+                <div class="lang-info">
+                  <span class="lang-name">Tamil</span>
+                  <span class="lang-level">Native</span>
+                </div>
+                <div class="lang-bubbles">
+                  <span class="bubble active"></span>
+                  <span class="bubble active"></span>
+                  <span class="bubble active"></span>
+                  <span class="bubble active"></span>
+                  <span class="bubble active"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Other Skills Widget -->
+            <div class="soft-skills-card-3d" id="softSkillsCard">
+              <h3>Core Strengths</h3>
+              <div class="soft-skills-tags">
+                <span class="soft-tag"><i data-lucide="brain"></i> Problem-Solving</span>
+                <span class="soft-tag"><i data-lucide="message-square-more"></i> Communication</span>
+                <span class="soft-tag"><i data-lucide="users"></i> Teamwork</span>
+                <span class="soft-tag"><i data-lucide="search"></i> Analytical Auditing</span>
+                <span class="soft-tag"><i data-lucide="shuffle"></i> Adaptive Learning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="section-container">
+        <h2 class="section-header scroll-anim">
+          <span class="section-header-num">07.</span> Contact Me
+        </h2>
+        <p class="section-desc scroll-anim">Have an opportunity, a project idea, or just want to connect? Send a message
+          and let's start collaborating.</p>
+
+        <div class="contact-grid">
+          <!-- Info Details Panel -->
+          <div class="contact-info-panel scroll-anim" id="contactInfoCard">
+            <div class="panel-glow"></div>
+            <h3>Connect Directly</h3>
+            <p>Feel free to reach out via phone, email, or through the contact panel.</p>
+
+            <div class="contact-details-list">
+              <a href="mailto:babuhusain2126@gmail.com" class="contact-detail-item">
+                <div class="detail-icon-box cyan-glow">
+                  <i data-lucide="mail"></i>
+                </div>
+                <div class="detail-text">
+                  <span class="detail-label">Email</span>
+                  <span class="detail-value">babuhusain2126@gmail.com</span>
+                </div>
+              </a>
+
+              <a href="tel:+917538850829" class="contact-detail-item">
+                <div class="detail-icon-box blue-glow">
+                  <i data-lucide="phone"></i>
+                </div>
+                <div class="detail-text">
+                  <span class="detail-label">Call / WhatsApp</span>
+                  <span class="detail-value">+91 75388 50829</span>
+                </div>
+              </a>
+
+              <div class="contact-detail-item">
+                <div class="detail-icon-box purple-glow">
+                  <i data-lucide="map-pinned"></i>
+                </div>
+                <div class="detail-text">
+                  <span class="detail-label">Location</span>
+                  <span class="detail-value">Thoothukudi, Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="https://github.com/babuhusain2126" target="_blank" rel="noopener noreferrer" class="social-btn"
+                aria-label="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  style="width: 20px !important; height: 20px !important; display: block !important;"
+                  class="lucide lucide-github">
+                  <path
+                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                  <path d="M9 18c-4.51 2-5-2-7-2" />
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/babu-husain/" target="_blank" rel="noopener noreferrer"
+                class="social-btn" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  style="width: 20px !important; height: 20px !important; display: block !important;"
+                  class="lucide lucide-linkedin">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect width="4" height="12" x="2" y="9" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </a>
+              <!-- <a href="#" class="social-btn" aria-label="Twitter"><i data-lucide="twitter" style="width: 20px; height: 20px;"></i></a> -->
+            </div>
+          </div>
+
+          <!-- Interactive 3D Control Panel Form -->
+          <div class="contact-form-panel scroll-anim" id="contactFormCard">
+            <form id="portfolioContactForm" class="contact-form">
+              <div class="form-row">
+                <div class="input-group">
+                  <input type="text" id="contactName" required placeholder=" " autocomplete="name">
+                  <label for="contactName">Your Name</label>
+                  <span class="input-border"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="input-group">
+                  <input type="email" id="contactEmail" required placeholder=" " autocomplete="email">
+                  <label for="contactEmail">Your Email</label>
+                  <span class="input-border"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="input-group">
+                  <textarea id="contactMessage" required placeholder=" " rows="5"></textarea>
+                  <label for="contactMessage">Your Message</label>
+                  <span class="input-border"></span>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-3d btn-submit" id="submitBtn">
+                <span>Send Message</span>
+                <i data-lucide="send" id="submitIcon"></i>
+              </button>
+
+              <!-- Form Feedback Message -->
+              <div class="form-feedback" id="formFeedback"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="section-container footer-container">
+      <div class="footer-left">
+        <p>&copy; 2026 Babu Husain S. Built with passion & 3D CSS.</p>
+      </div>
+      <div class="footer-right">
+        <a href="#hero" class="back-to-top">
+          <span>Back to top</span>
+          <i data-lucide="chevrons-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+</body>
+
+</html>

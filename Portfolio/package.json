@@ -1,0 +1,10 @@
+{
+  "name": "babu-husain-portfolio",
+  "version": "1.0.0",
+  "description": "3D Glassmorphic Portfolio for Babu Husain S",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y http-server -p 3000 ."
+  },
+  "dependencies": {}
+}
